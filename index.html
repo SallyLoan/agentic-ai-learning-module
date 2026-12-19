@@ -818,25 +818,21 @@ Ask me first if the market or region is unclear.</pre></div>
   <div class="lab" id="lab-linkedin">
    <header><h3>Lab 6.1 · Create a skill: /linkedin-post</h3><span class="time">About 10 min · Free plan</span></header>
    <div class="shotwrap"><div class="shot" id="shotD">
-    <div class="bar"><i></i><i></i><i></i><u>claude.ai/customize/skills</u></div>
-    <div class="ui">
-     <div class="side"><span class="lg">Customize</span><span class="act" id="d-sk">Skills</span><span>Connectors</span><span>Plugins</span></div>
-     <div class="main" style="min-height:390px">
-      <div style="display:flex;justify-content:space-between;align-items:center"><b style="font:700 18px 'Plus Jakarta Sans',sans-serif">Skills</b><span class="ib" id="d-plus">+</span></div>
-      <div class="menu" style="right:24px;top:56px"><span class="hv" id="d-write">Write skill instructions</span><span id="d-claude">Create with Claude</span><span>Upload a skill</span></div>
-      <div style="max-width:300px;margin-top:16px">
-       <div class="lab2" style="font-size:11px;color:#6b6656;font-weight:600">Skill name</div><div class="fld" id="d-name">linkedin-post</div>
-       <div class="lab2" style="font-size:11px;color:#6b6656;font-weight:600">Description</div><div class="fld" id="d-desc">Turn my notes into a LinkedIn post.</div>
-       <div class="lab2" style="font-size:11px;color:#6b6656;font-weight:600">Instructions</div><div class="fld" id="d-ins" style="height:78px;color:#6b6656">Write a LinkedIn post from what I give you. 1. Hook in the first line…</div>
-       <span class="pb" id="d-save">Create</span>
+    <div class="bar"><i></i><i></i><i></i><u>claude.ai/new</u></div>
+    <div class="main" style="min-height:400px;padding:22px 40px">
+     <div style="display:flex;justify-content:flex-end"><div id="d-msg" style="background:#efece3;border-radius:14px;padding:10px 14px;max-width:420px">Create a skill for me called <b>linkedin-post</b>. Use exactly the name, description and instructions below…</div></div>
+     <div style="margin-top:16px;max-width:520px"><span style="color:#d97757">✳</span> Here is your skill. It runs when you type /linkedin-post or ask for a LinkedIn post.
+      <div id="d-card" style="margin-top:10px;border:1px solid #d6d1c4;background:#fff;border-radius:12px;padding:12px 14px">
+       <b style="font:700 14px 'Plus Jakarta Sans',sans-serif">linkedin-post</b> <small style="color:#6b6656">· Skill</small>
+       <div style="color:#6b6656;margin-top:4px;font-size:12px">Turn my notes into a LinkedIn post.</div>
+       <div style="margin-top:10px"><span class="pb" id="d-save">Save</span></div>
       </div>
      </div>
+     <div class="comp" style="margin-top:22px;max-width:560px"><div class="txt">Reply…</div><div class="crow"><span class="ib">+</span></div></div>
     </div>
-    <b class="co" data-n="1" data-to="d-sk" style="left:6px;top:250px">Customize › Skills</b>
-    <b class="co" data-n="2" data-to="d-plus" style="left:560px;top:44px">+ to add a skill</b>
-    <b class="co" data-n="3" data-to="d-write" style="left:640px;top:240px">Write skill instructions</b>
-    <b class="co" data-n="4" data-to="d-name" style="left:500px;top:132px">Fill in the 3 fields</b>
-    <b class="co" data-n="5" data-to="d-save" style="left:290px;top:312px">Save</b>
+    <b class="co" data-n="1" data-to="d-msg" style="left:40px;top:70px">Paste the prompt, send</b>
+    <b class="co" data-n="2" data-to="d-card" style="left:640px;top:150px">Claude builds the skill</b>
+    <b class="co" data-n="3" data-to="d-save" style="left:640px;top:250px">Save it (label may differ)</b>
    </div></div>
    <div class="shotwrap"><div class="shot" id="shotE">
     <div class="bar"><i></i><i></i><i></i><u>claude.ai/new</u></div>
@@ -844,20 +840,23 @@ Ask me first if the market or region is unclear.</pre></div>
      <div class="menu" style="position:relative;max-width:360px;margin:0 0 6px 0" id="e-menu"><span class="hv" id="e-item"><b>linkedin-post</b><small style="color:#6b6656">Turn my notes into a LinkedIn post</small></span><span>meeting-minute-process</span><span>trip-brief</span></div>
      <div class="comp" style="max-width:560px"><div class="txt f"><span id="e-slash" style="background:#fde8e8;border-radius:4px;padding:0 3px">/linkedin-post</span> finished WSQ AI course last week…</div><div class="crow"><span class="ib">+</span><span class="ib send" id="e-send">↑</span></div></div>
     </div>
-    <b class="co" data-n="6" data-to="e-slash" style="left:60px;top:282px">Type / then the skill name</b>
-    <b class="co" data-n="7" data-to="e-item" style="left:450px;top:60px">Pick it from the list</b>
-    <b class="co" data-n="8" data-to="e-send" style="left:640px;top:236px">Add your notes, send</b>
+    <b class="co" data-n="4" data-to="e-slash" style="left:60px;top:282px">Type / then the skill name</b>
+    <b class="co" data-n="5" data-to="e-item" style="left:450px;top:60px">Pick it from the list</b>
+    <b class="co" data-n="6" data-to="e-send" style="left:640px;top:236px">Add your notes, send</b>
    </div></div>
-   <p class="cap">Simplified drawings: creating a skill, then calling it with a slash. Your menu may say Settings › Capabilities instead of Customize.</p>
+   <p class="cap">Simplified drawings: creating a skill in a chat, then calling it with a slash. The save button on Claude’s skill card may have a different label on your screen.</p>
    <ol class="steps">
-    <li>Open <b>Customize</b> and choose <b>Skills</b> (callout 1).</li>
-    <li>Click <b>+</b> (callout 2) and choose <b>Write skill instructions</b> (callout 3).</li>
-    <li>Fill in the three fields from the prompt below: <b>Name</b>, <b>Description</b>, <b>Instructions</b> (callout 4). Click <b>Create</b> (callout 5) and make sure the skill is switched on.</li>
-    <li>Start a new chat. Type <b>/</b> and the first letters of the name (callout 6), then pick the skill (callout 7).</li>
-    <li>After the command, paste the sample notes below and send (callout 8).</li>
+    <li><b>Once only:</b> open <b>Settings › Capabilities</b> and switch on <b>Code execution and file creation</b> (newer screens call it <b>Create and edit files</b>). Skills do not work without it.</li>
+    <li>Click <b>+ New</b>. Copy the prompt below, paste it and send (callout 1).</li>
+    <li>Answer any question Claude asks. Claude builds the skill and shows it to you (callout 2).</li>
+    <li>Save the skill (callout 3). Then open <b>Plugins</b> in the sidebar and check <b>linkedin-post</b> is listed and switched on.</li>
+    <li>Start a new chat. Type <b>/</b> and the first letters of the name (callout 4), then pick the skill (callout 5).</li>
+    <li>After the command, paste the sample notes below and send (callout 6).</li>
     <li>Check the result against the rules: hook under 15 words? 150–250 words? Only your facts?</li>
    </ol>
-   <div class="pr" data-t="Skill: linkedin-post" data-s="Skills"><div class="ph"><b>Skill fields (SKILL.md)</b><button class="cp">Copy</button></div><pre>---
+   <div class="pr" data-t="Skill: linkedin-post (create in chat)" data-s="Skills"><div class="ph"><b>Create the skill in chat</b><button class="cp">Copy</button></div><pre>Create a skill for me called linkedin-post. Use exactly the name, description and instructions below. When it is ready, let me save it to my skills.
+
+---
 name: linkedin-post
 description: Turn my notes into a LinkedIn post.
 ---
@@ -874,13 +873,13 @@ Rules:
 - Use only facts I give; mark gaps [add detail]
 - Offer 2 hook options to choose from</pre></div>
    <div class="pr" data-t="Test input for /linkedin-post" data-s="Skills"><div class="ph"><b>Test it with these notes</b><button class="cp">Copy</button></div><pre>/linkedin-post - finished WSQ AI course last week, 3 days, info tech - main lesson: write prompts like instructions, not questions - built a command that turns notes into LinkedIn posts - used to take me ~30 min per post, now ~10 - post twice a week so that's 40 min/week back - surprised how simple it was, no coding - want to try one for meeting summaries next</pre></div>
-   <div class="note t2"><b>Shortcut: let Claude write the skill</b>Choose <b>Create with Claude</b>, or ask in a chat: “Write a SKILL.md for this. The name must use lowercase letters and hyphens only. The description must say when to use it, in words I would really type.” Then paste your instruction.</div>
+   <div class="note t2"><b>No save button?</b>Ask Claude: “Give me this skill as a ZIP file, with the skill folder at the root.” Download it, open <b>Plugins</b> in the sidebar, click <b>Add</b>, choose <b>Upload plugin</b> and pick the ZIP. Source: <a href="https://support.claude.com/en/articles/12512180-using-skills-in-claude">Use skills in Claude</a> (Claude Help Center).</div>
   </div>
 
   <div class="lab" id="lab-minutes">
    <header><h3>Lab 6.2 · Skill: meeting minute processor</h3><span class="time">About 10 min · Free plan</span></header>
    <ol class="steps">
-    <li>Create a new skill the same way as Lab 6.1, using the fields below.</li>
+    <li>Create a new skill in chat the same way as Lab 6.1: start your message with “Create a skill for me called meeting-minute-process. Use exactly the name, description and instructions below.” and paste the fields below after it.</li>
     <li>Download <b>Informal Meeting Notes</b> from the class Padlet.</li>
     <li>In a new chat, attach the notes and type: “Summarise this meeting.” <b>Do not</b> type the slash command. Did the skill fire by itself? That is the description doing its job.</li>
    </ol>
