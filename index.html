@@ -295,33 +295,37 @@ footer a{color:var(--gold)}
   <h3>Find your way around Claude</h3>
   <div class="shotwrap"><div class="shot" id="shotA">
    <div class="bar"><i></i><i></i><i></i><u>claude.ai</u></div>
-   <div class="ui">
+   <div class="ui" style="grid-template-columns:200px minmax(0,1fr)">
     <div class="side">
-     <span class="lg">Claude</span>
-     <span id="a-new">+ New chat</span><span>Chats</span><span id="a-proj">Projects</span><span id="a-lib">Library</span><span id="a-cust">Customize</span>
-     <span class="bot" id="a-set">Your name · Settings</span>
+     <span class="lg" style="display:flex;align-items:center;justify-content:space-between">Claude <span id="a-mode" style="display:inline-flex;gap:2px;padding:2px;border:1px solid #d6d1c4;border-radius:8px;font:600 11px Inter,sans-serif"><span style="padding:2px 6px;background:#fff;border-radius:6px">Chat</span><span style="padding:2px 6px">&lt;/&gt;</span></span></span>
+     <span id="a-new" class="act">+ New</span><span>Search</span><span id="a-proj">Projects</span><span id="a-lib">Your library</span><span>Claude Duet</span><span>Explore <small style="color:#6b6656">Beta</small></span><span id="a-plug">Plugins</span>
+     <span style="margin-top:10px;color:#6b6656;font-size:12px">Pinned ›</span><span style="color:#6b6656;font-size:12px">Recents ›</span>
     </div>
-    <div class="main" style="min-height:360px">
-     <div style="text-align:center;font:600 22px 'Plus Jakarta Sans',sans-serif;margin:34px 0 140px">How can I help you today?</div>
-     <div class="comp"><div class="txt">Type your prompt here…</div>
-      <div class="crow"><span class="ib" id="a-plus">+</span><span class="ib">Tools</span><span class="ib" id="a-model" style="margin-left:auto">Opus ▾</span><span class="ib send">↑</span></div></div>
+    <div class="main" style="min-height:450px">
+     <div style="text-align:center;font:600 24px 'Plus Jakarta Sans',sans-serif;margin:120px 0 22px"><span style="color:#d97757">✳</span> Back at it</div>
+     <div class="comp" style="margin-left:90px"><div class="txt" id="a-slash" style="display:inline-block;min-height:0">Type / for skills</div><div style="height:20px"></div>
+      <div class="crow"><span class="ib" id="a-plus">+</span><span class="ib" style="margin-left:auto">🎙</span></div></div>
+     <div class="crow" style="margin-left:90px;font-weight:600"><span id="a-pp" style="padding:2px 6px">Project ▾</span><span id="a-model" style="margin-left:auto;padding:2px 6px">Opus 5.5 <span style="color:#6b6656;font-weight:500">Medium</span></span><span style="padding:2px 6px">Auto</span></div>
     </div>
    </div>
-   <b class="co" data-n="1" data-to="a-new" style="left:200px;top:62px">New chat: one task per chat</b>
-   <b class="co" data-n="2" data-to="a-proj" style="left:200px;top:122px">Projects: agent workspaces</b>
-   <b class="co" data-n="3" data-to="a-lib" style="left:200px;top:165px">Library: your artifacts</b>
-   <b class="co" data-n="4" data-to="a-cust" style="left:200px;top:208px">Customize: skills, connectors</b>
-   <b class="co" data-n="5" data-to="a-plus" style="left:240px;top:302px">+ : attach files, turn on connectors</b>
-   <b class="co" data-n="6" data-to="a-model" style="left:560px;top:212px">Choose the model</b>
+   <b class="co" data-n="1" data-to="a-new" style="left:250px;top:56px">New: one task per chat</b>
+   <b class="co" data-n="2" data-to="a-mode" style="left:250px;top:8px">Chat or Code</b>
+   <b class="co" data-n="3" data-to="a-proj" style="left:250px;top:104px">Projects: agent workspaces</b>
+   <b class="co" data-n="4" data-to="a-lib" style="left:250px;top:146px">Your library: artifacts you made</b>
+   <b class="co" data-n="5" data-to="a-plug" style="left:215px;top:410px">Plugins: bundles of skills and connectors</b>
+   <b class="co" data-n="6" data-to="a-slash" style="left:560px;top:110px">Type / to use a skill</b>
+   <b class="co" data-n="7" data-to="a-plus" style="left:400px;top:286px">+ : attach files</b>
+   <b class="co" data-n="8" data-to="a-pp" style="left:510px;top:410px">Work inside a project</b>
+   <b class="co" data-n="9" data-to="a-model" style="left:700px;top:410px">Model and effort</b>
   </div></div>
-  <p class="cap">Simplified drawing of the Claude home screen. Labels follow the course slides; your version may differ slightly.</p>
+  <p class="cap">Simplified drawing of the Claude home screen (December 2026 layout). Your greeting shows your own name.</p>
   <div class="note t2"><b>Which model?</b>Use the smaller, faster model for quick, simple tasks and the most capable model for complex, high-stakes work. The more effort you ask for, the more usage it spends.</div>
 
   <div class="lab" id="lab-3prompts">
    <header><h3>Lab 1.1 · One scenario, three prompts</h3><span class="time">About 15 min · Free plan</span></header>
    <p>See for yourself how the same wish (“help me eat healthily”) changes from Generative AI, to AI agent, to Agentic AI.</p>
    <ol class="steps">
-    <li>Click <b>+ New chat</b> (callout 1 above). Use a <b>new chat for each prompt</b>, so earlier answers don't leak in.</li>
+    <li>Click <b>+ New</b> (callout 1 above). Use a <b>new chat for each prompt</b>, so earlier answers don't leak in.</li>
     <li>Copy the <b>Generative AI</b> prompt, paste it and send. Note: one answer, no questions, no checking.</li>
     <li>New chat. Send the <b>AI agent</b> prompt. Note: a role, one job, and it mentions tools.</li>
     <li>New chat. Send the <b>Agentic AI</b> prompt. Note: a goal, numbered steps, a budget check, and it must ask before ordering.</li>
@@ -478,7 +482,7 @@ Now rewrite: "Meeting postponed to next Friday."</pre></div>
    <ol class="steps">
     <li>In a new chat, send the prompt below and answer its questions.</li>
     <li>Copy the instruction text Claude writes for you.</li>
-    <li>Open <b>Settings</b> (your name, bottom-left of the sidebar; callout on the home screen guide) and find the field for <b>personal preferences</b> (what Claude should know about you).</li>
+    <li>Open <b>Settings</b> (click your name or initial in the sidebar) and find the field for <b>personal preferences</b> (what Claude should know about you).</li>
     <li>Paste, save, and start a new chat to test it: ask something from your work and see if the style changed.</li>
    </ol>
    <div class="pr" data-t="Personalise the AI" data-s="Prompting"><div class="ph"><b>Personalisation prompt</b><button class="cp">Copy</button></div><pre>What is a good instruction prompt based on my context, so I can personalise the AI? Ask me first about:
@@ -575,7 +579,7 @@ Please start in Plan Mode.
  <div class="in">
   <div class="kicker">Module 4 · LO4</div>
   <h2>Artifacts turn a conversation into something you can use: a doc, a deck, an app</h2>
-  <p class="lead">An artifact is a document, slide deck, design, dashboard or working app that Claude builds beside the chat. Your artifacts are kept in the <b>Library</b>.</p>
+  <p class="lead">An artifact is a document, slide deck, design, dashboard or working app that Claude builds beside the chat. Your artifacts are kept in <b>Your library</b>.</p>
   <div class="note"><b>Key note</b>The best artifacts come at the <b>end</b> of a conversation, when Claude already understands the problem. Discuss first, then say “Now create it as an artifact.” Need a file? Ask for a downloadable PDF or use the download option.</div>
 
   <div class="lab" id="lab-artifacts">
@@ -584,7 +588,7 @@ Please start in Plan Mode.
     <li>Start a new chat. Copy one prompt below and fill in every [bracket].</li>
     <li>Send. The artifact opens on the right of the chat.</li>
     <li>Improve it in plain words, one change at a time: “Make the headline shorter.”</li>
-    <li>Find it again later in <b>Library</b> (callout 3 on the home screen guide).</li>
+    <li>Find it again later in <b>Your library</b> (callout 4 on the home screen guide).</li>
     <li>For the dashboard, download the sample CSV from the class Padlet and attach it with <b>+</b>.</li>
    </ol>
    <div class="pr" data-t="Artifact: Doc (handout)" data-s="Artifacts"><div class="ph"><b>Activity 1 · Docs</b><button class="cp">Copy</button></div><pre>CONTEXT: I'm creating [handout / guide / policy / proposal] for [audience: who, prior knowledge, why they'll read it]. It will be used [when/where — e.g. after a workshop, printed, shared with parents]. Key source material: [paste or attach].
@@ -681,7 +685,7 @@ Max 5 bullet points per slide, simple English, with speaker notes. Suggest an im
    <div class="shotwrap"><div class="shot" id="shotB">
     <div class="bar"><i></i><i></i><i></i><u>claude.ai/projects</u></div>
     <div class="ui" style="grid-template-columns:160px minmax(0,1fr) minmax(0,1fr)">
-     <div class="side"><span class="lg">Claude</span><span>+ New chat</span><span>Chats</span><span class="act" id="b-side">Projects</span><span>Library</span><span>Customize</span></div>
+     <div class="side"><span class="lg">Claude</span><span>+ New</span><span>Search</span><span class="act" id="b-side">Projects</span><span>Your library</span><span>Plugins</span></div>
      <div class="main" style="min-height:330px">
       <div style="display:flex;justify-content:space-between;align-items:center"><b style="font:700 18px 'Plus Jakarta Sans',sans-serif">Projects</b><span class="pb" id="b-new">+ New project</span></div>
       <div class="mb" style="margin-top:16px">HR Assistant<br><small style="color:#6b6656">Updated 2 days ago</small></div>
